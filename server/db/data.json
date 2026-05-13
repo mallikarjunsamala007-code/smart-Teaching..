@@ -1,0 +1,248 @@
+{
+  "users": [
+    {
+      "id": "1778399157387",
+      "name": "Mallikarjun",
+      "email": "k56106812@gmail.com",
+      "password": "$2b$10$oG3mkDcjgcMVKcSfCJ0F9uAK6KeKPjludaQ8SLSruQNQYbsiYGzCy",
+      "school": "ZPHS",
+      "subject": "Maths"
+    },
+    {
+      "id": "1778484409048",
+      "name": "mallikarjun",
+      "email": "king@1234",
+      "password": "$2b$10$e65NTP41Wf1rhcANAIB4i.uNJb312bmAATqh3s2iFyCcY8LQbHSdu",
+      "school": "ZPHS",
+      "subject": "Maths"
+    }
+  ],
+  "students": [
+    {
+      "id": "1778400160254",
+      "teacherId": "1778399157387",
+      "name": "MALLIKARJUN",
+      "subject": "MATHS",
+      "scores": [
+        {
+          "testName": "Initial Test",
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1778400091810",
+      "teacherId": "1778399157387",
+      "topic": "Trigonametry",
+      "gradeLevel": "5",
+      "duration": "40",
+      "objectives": "Maths Text books and youtube",
+      "content": "\n### Introduction\nWelcome to the lesson on **Trigonametry** for Grade 5. We will explore the fundamental concepts today.\n\n### Main Activity\n1. **Interactive Discussion:** Discuss the history and significance of Trigonametry.\n2. **Group Work:** Students will split into groups of 4 to create a mind map about Trigonametry.\n3. **Presentation:** Each group presents their findings.\n\n### Assessment\n- 10-minute quick quiz on the key points.\n- Peer review of mind maps.\n\n### Homework\nWrite a 1-page summary on how Trigonametry impacts our daily lives.\n  ",
+      "createdAt": 1778400091810
+    },
+    {
+      "id": "1778484795736",
+      "teacherId": "1778484409048",
+      "topic": "laplace transforms",
+      "gradeLevel": "12",
+      "duration": "55",
+      "objectives": "hello world",
+      "content": "\n### Introduction\nWelcome to the lesson on **laplace transforms** for Grade 12. We will explore the fundamental concepts today.\n\n### Main Activity\n1. **Interactive Discussion:** Discuss the history and significance of laplace transforms.\n2. **Group Work:** Students will split into groups of 4 to create a mind map about laplace transforms.\n3. **Presentation:** Each group presents their findings.\n\n### Assessment\n- 10-minute quick quiz on the key points.\n- Peer review of mind maps.\n\n### Homework\nWrite a 1-page summary on how laplace transforms impacts our daily lives.\n  ",
+      "createdAt": 1778484795736
+    },
+    {
+      "id": "1778484858611",
+      "teacherId": "1778484409048",
+      "topic": "laplace transforms",
+      "gradeLevel": "12",
+      "duration": "55",
+      "objectives": "hello world",
+      "content": "\n### Introduction\nWelcome to the lesson on **laplace transforms** for Grade 12. We will explore the fundamental concepts today.\n\n### Main Activity\n1. **Interactive Discussion:** Discuss the history and significance of laplace transforms.\n2. **Group Work:** Students will split into groups of 4 to create a mind map about laplace transforms.\n3. **Presentation:** Each group presents their findings.\n\n### Assessment\n- 10-minute quick quiz on the key points.\n- Peer review of mind maps.\n\n### Homework\nWrite a 1-page summary on how laplace transforms impacts our daily lives.\n  ",
+      "createdAt": 1778484858611
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "1778400120286",
+      "teacherId": "1778399157387",
+      "topic": "Solar system",
+      "numQuestions": "5",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "question": "Sample Medium question 1 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 2 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 3 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 4 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 5 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        }
+      ],
+      "createdAt": 1778400120286
+    },
+    {
+      "id": "1778400120876",
+      "teacherId": "1778399157387",
+      "topic": "Solar system",
+      "numQuestions": "5",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "question": "Sample Medium question 1 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 2 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 3 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 4 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 5 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        }
+      ],
+      "createdAt": 1778400120876
+    },
+    {
+      "id": "1778484877349",
+      "teacherId": "1778484409048",
+      "topic": "Solar system",
+      "numQuestions": "5",
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "question": "Sample Medium question 1 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 2 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 3 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 4 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        },
+        {
+          "question": "Sample Medium question 5 about Solar system?",
+          "options": [
+            "Option A for Solar system",
+            "Option B for Solar system",
+            "Option C for Solar system",
+            "Option D for Solar system"
+          ],
+          "correctAnswer": "Option A for Solar system"
+        }
+      ],
+      "createdAt": 1778484877349
+    }
+  ]
+}
